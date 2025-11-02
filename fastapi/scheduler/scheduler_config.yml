@@ -1,0 +1,19 @@
+# Scheduler Service Configuration
+
+
+# Application Settings (moved from .env)
+verbose: true
+
+# Storage Configuration (from docker volume mount)
+storage_path: "/data/cv-files"
+
+# Scheduler Settings (moved from .env file)
+scheduler_interval_minutes: 7 # was SCHEDULER_INTERVAL_MINUTES in .env
+scheduler_max_files_per_run: 20 # was SCHEDULER_MAX_FILES_PER_RUN in .env
+scheduler_max_concurrent: 20 # was SCHEDULER_MAX_CONCURRENT in .env
+scheduler_max_retries_per_file: 2 # was SCHEDULER_MAX_RETRIES_PER_FILE in .env
+
+# API Configuration for scheduler -> fastapi calls
+api_base_url: "http://fastapi:8000" # Container network address
+api_prefix: "/api/v1"
+

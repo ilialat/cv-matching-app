@@ -1,0 +1,9 @@
+.env
+cv-files/
+.DS_Store
+__pycache__/
+docs/
+*.csv
+
+# Don't ignore example files
+!.env.example

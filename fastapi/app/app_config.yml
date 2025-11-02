@@ -1,0 +1,29 @@
+# Application Settings
+verbose: true
+max_file_size_mb: 4.5 # Bedrock Limit - 4.5 MB
+
+matching_retries: 2 # Number of retries for CV-Job matching operations
+
+# Bedrock Configuration
+bedrock_max_tokens: 131000 # Claude Limit - 131072
+bedrock_temperature: 0.0 # Set to 0.0 for maximum determinism
+bedrock_top_p: 0.01 # Very low value for maximum determinism
+bedrock_seed: 12345 # Fixed seed for reproducible results
+bedrock_read_timeout: 3600
+bedrock_connect_timeout: 60
+bedrock_internal_retries: 2
+
+# Storage Configuration (from docker-compose.yml volume mount)
+storage_path: "/data/cv-files"
+
+# API Configuration (hardcoded values from config.py)
+api_base_url: "http://fastapi:8000" # Container network address
+api_prefix: "/api/v1" # API prefix from config.py
+
+# Prompt Configuration (hardcoded values from config.py)
+prompt_extraction_version: "v1.1"
+prompt_matching_version: "v1.0"
+
+# Sentry Configuration (Optional - for error monitoring)
+sentry_dsn: "" # Add your Sentry DSN here if using error monitoring
+environment: "development"

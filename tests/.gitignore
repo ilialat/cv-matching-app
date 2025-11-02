@@ -1,0 +1,7 @@
+.env
+cv-files/
+.DS_Store
+__pycache__/
+docs/
+*.csv
+.env.test
